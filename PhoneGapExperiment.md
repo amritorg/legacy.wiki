@@ -1,0 +1,1 @@
+ It is a learn and play experiment. Scripts are based on phone gap framework examples to create a light web sql db.
